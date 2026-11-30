@@ -1,128 +1,180 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HUB IGS · Hub de Inteligencia y Gestión en Seguridad</title>
-    <style>
-        :root {
-            --color-fondo: #121212; /* Grafito oscuro */
-            --color-primario: #003366; /* Azul marino */
-            --color-secundario: #D4AF37; /* Dorado corporativo */
-            --color-texto: #F5F5F5; /* Gris claro / Blanco */
-            --color-tarjeta: #1E1E1E; /* Grafito claro */
-        }
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: var(--color-fondo);
-            color: var(--color-texto);
-            line-height: 1.6;
-        }
-        header {
-            background: linear-gradient(135deg, var(--color-primario) 0%, #001a33 100%);
-            padding: 2rem 1rem;
-            text-align: center;
-            border-bottom: 3px solid var(--color-secundario);
-        }
-        header h1 {
-            margin: 0;
-            font-size: 2.5rem;
-            color: var(--color-secundario);
-            letter-spacing: 2px;
-        }
-        header p {
-            margin: 0.5rem 0 0;
-            font-size: 1.1rem;
-            font-style: italic;
-            color: #FFFFFF;
-        }
-        nav {
-            background-color: #000000;
-            padding: 1rem;
-            text-align: center;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-        nav a {
-            color: var(--color-texto);
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: bold;
-            text-transform: uppercase;
-            font-size: 0.9rem;
-            transition: color 0.3s;
-        }
-        nav a:hover {
-            color: var(--color-secundario);
-        }
-        section {
-            padding: 4rem 2rem;
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-        h2 {
-            color: var(--color-secundario);
-            border-bottom: 2px solid var(--color-primario);
-            padding-bottom: 0.5rem;
-            font-size: 2rem;
-        }
-        .mision-text {
-            font-size: 1.1rem;
-            text-align: justify;
-        }
-        .metodologia-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            margin-top: 2rem;
-        }
-        .fase-card {
-            background-color: var(--color-tarjeta);
-            padding: 2rem;
-            border-radius: 8px;
-            border-left: 5px solid var(--color-secundario);
-            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
-        }
-        .fase-card h3 {
-            color: #FFFFFF;
-            margin-top: 0;
-        }
-        .alerta-foda {
-            background-color: rgba(212, 175, 55, 0.1);
-            border: 1px solid var(--color-secundario);
-            padding: 1rem;
-            border-radius: 5px;
-            margin-top: 2rem;
-            text-align: center;
-            font-weight: bold;
-        }
-        footer {
-            background-color: #000000;
-            text-align: center;
-            padding: 2rem;
-            margin-top: 4rem;
-            border-top: 1px solid var(--color-primario);
-            font-size: 0.9rem;
-            color: #888;
-        }
-        @media (max-width: 768px) {
-            header h1 { font-size: 1.8rem; }
-            nav a { display: block; margin: 10px 0; }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HUB IGS · Hub de Inteligencia y Gestión en Seguridad</title>
+<style>
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212;
+    color: #F5F5F5;
+    line-height: 1.6;
+}
+header {
+    background: linear-gradient(135deg, #003366 0%, #001a33 100%);
+    padding: 3rem 1rem;
+    text-align: center;
+    border-bottom: 3px solid #D4AF37;
+}
+header h1 {
+    margin: 0;
+    font-size: 3rem;
+    color: #D4AF37;
+    letter-spacing: 3px;
+}
+header p {
+    margin: 0.5rem 0 0;
+    font-size: 1.2rem;
+    font-style: italic;
+    color: #FFFFFF;
+}
+header .tagline {
+    font-size: 0.95rem;
+    margin-top: 15px;
+    color: #D4AF37;
+}
+nav {
+    background-color: #000000;
+    padding: 1rem;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #D4AF37;
+}
+nav a {
+    color: #F5F5F5;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+nav a:hover {
+    color: #D4AF37;
+}
+section {
+    padding: 4rem 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+h2 {
+    color: #D4AF37;
+    border-bottom: 2px solid #003366;
+    padding-bottom: 0.5rem;
+    font-size: 2rem;
+}
+.mision-text {
+    font-size: 1.1rem;
+    text-align: justify;
+}
+.metodologia-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+.fase-card {
+    background-color: #1E1E1E;
+    padding: 2rem;
+    border-radius: 8px;
+    border-left: 5px solid #D4AF37;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+.fase-card h3 {
+    color: #D4AF37;
+    margin-top: 0;
+}
+.alerta-foda {
+    background-color: rgba(212, 175, 55, 0.1);
+    border: 1px solid #D4AF37;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-top: 2rem;
+    text-align: center;
+    font-weight: bold;
+    color: #D4AF37;
+}
+footer {
+    background-color: #000000;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 4rem;
+    border-top: 1px solid #003366;
+    font-size: 0.9rem;
+    color: #888;
+}
+</style>
 </head>
 <body>
 
-    <header>
-        <h1>HUB IGS</h1>
-        <p>Hub de Inteligencia y Gestión en Seguridad</p>
-        <p style="font-size: 0.9rem; margin-top: 10px; color: var(--color-secundario);">Prevención estratégica · Protección jurídica · Profesionalismo corporativo</p>
-    </header>
+<header>
+    <h1>HUB IGS</h1>
+    <p>Hub de Inteligencia y Gestión en Seguridad</p>
+    <p class="tagline">Prevención estratégica · Protección jurídica · Profesionalismo corporativo</p>
+</header>
 
-    <nav>
-        <a href="#inicio">Inicio</a>
-        <a href="#mision">Misión</a>
-        <a
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#mision">Misión</a>
+    <a href="#metodologia">Metodología</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio">
+    <h2>Bienvenido al HUB</h2>
+    <p class="mision-text">
+        Somos una consultoría intelectual independiente especializada en inteligencia, gestión y seguridad para organizaciones que exigen trazabilidad auditable. No dependemos de proveedores de guardias, de vendedores de tecnología ni de intermediarios. Nuestro activo es el criterio, la metodología y la soberanía de la información.
+    </p>
+</section>
+
+<section id="mision">
+    <h2>Misión Institucional</h2>
+    <p class="mision-text">
+        Brindar a la alta dirección y a los tomadores de decisiones un marco de inteligencia corporativa que permita diagnosticar vulnerabilidades operativas, auditar protocolos de seguridad existentes y transferir capacidades de gestión de riesgo. Actuamos bajo estrictos principios de confidencialidad, ética profesional y rigor metodológico, tratando cada engagement como un ejercicio de soberanía intelectual.
+    </p>
+</section>
+
+<section id="metodologia">
+    <h2>Metodología FOR&CAP</h2>
+    <p>Nuestro marco operativo se estructura en tres fases secuenciales e ineludibles:</p>
+    
+    <div class="metodologia-grid">
+        <div class="fase-card">
+            <h3>1. Diagnosticar</h3>
+            <p>Identificación de la superficie de riesgo, mapeo de activos críticos y evaluación del entorno operativo real, más allá de la percepción subjetiva.</p>
+        </div>
+        <div class="fase-card">
+            <h3>2. Auditar</h3>
+            <p>Revisión forense de protocolos, contratos y cadenas de custodia existentes. Detección de brechas entre el diseño teórico y la ejecución en campo.</p>
+        </div>
+        <div class="fase-card">
+            <h3>3. Transferir</h3>
+            <p>Entrega de protocolos accionables, capacitación de cuadros directivos y establecimiento de métricas de control. No vendemos implementaciones; transferimos inteligencia.</p>
+        </div>
+    </div>
+
+    <div class="alerta-foda">
+        ⚠️ Nota de rigor: FOR&CAP es un marco de inteligencia operativa. No es un análisis FODA.
+    </div>
+</section>
+
+<section id="contacto">
+    <h2>Contacto Profesional</h2>
+    <p>Para solicitudes de consultoría, auditorías o colaboraciones institucionales, utilice nuestros canales oficiales.</p>
+    <p style="color: #D4AF37; font-weight: bold; font-size: 1.1rem;">
+        Correo institucional: hub-forcap@proton.me
+    </p>
+</section>
+
+<footer>
+    <p>&copy; 2026 HUB IGS · Hub de Inteligencia y Gestión en Seguridad. Todos los derechos reservados.</p>
+    <p>Metodología FOR&CAP · Propiedad Intelectual Protegida.</p>
+</footer>
+
+</body>
+</html>
